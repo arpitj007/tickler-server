@@ -1,6 +1,6 @@
 # Terms of use
 
-**Effective:** [DATE OF FIRST RELEASE]
+**Effective:** 6 December 2026
 
 These terms cover the Tickler apps for iPhone and Android and Tickler Cloud. The Tickler server software has its own license (see below). Plain language, because it's a simple product.
 
@@ -60,6 +60,6 @@ We may update these terms; the effective date above will change and we'll mentio
 
 ## 10. Contact
 
-support@gettickler.com, or [GitHub Discussions](https://github.com/arpitj007/tickler-server/discussions).
+support@tickler.cloud, or [GitHub Discussions](https://github.com/arpitj007/tickler-server/discussions).
 
 Governing law: [OWNER TO DECIDE, e.g. the country of the developer's residence].

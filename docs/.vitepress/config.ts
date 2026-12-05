@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path'
 
 // The one value to change when the domain is decided.
 // Override at build time with DOCS_SITE_URL, e.g. on a Cloudflare Pages preview.
-export const SITE_URL = (process.env.DOCS_SITE_URL ?? 'https://docs.gettickler.com').replace(/\/$/, '')
+export const SITE_URL = (process.env.DOCS_SITE_URL ?? 'https://docs.tickler.cloud').replace(/\/$/, '')
 
 const REPO = 'https://github.com/arpitj007/tickler-server'
 

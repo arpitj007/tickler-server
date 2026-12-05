@@ -12,7 +12,7 @@ Two ways to run it:
 
 - **Self-hosted** (this repo, free): your data stays on your server; we never see it.
 - **Tickler Cloud** (subscription in the app): we host a private server for you. It runs this same
-  code, one isolated database per customer; see the [privacy policy](https://docs.gettickler.com/privacy)
+  code, one isolated database per customer; see the [privacy policy](https://docs.tickler.cloud/privacy)
   for what that means for your data. Cloud's own code is in `src/cloud/` and
   [`docs/reference/cloud-contract.md`](docs/reference/cloud-contract.md).
 

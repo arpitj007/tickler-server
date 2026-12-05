@@ -33,8 +33,8 @@ Not legal advice: for a paid product, a short consult with a trademark attorney 
 
 Recommendation: buy **gettickler.com** (and optionally gettickler.app to protect it) through Cloudflare Registrar, so DNS, the docs site on Pages and email routing live in one place. Then:
 
-- `docs.gettickler.com`: the docs site (see `docs/reference/hosting-docs.md`). Until then, the Cloudflare Pages default address works and `DOCS_SITE_URL` covers it.
-- Email routing (Cloudflare Email Routing, free) for `security@`, `privacy@` and `support@gettickler.com` to the owner's inbox. These addresses are already used in `SECURITY.md`, the privacy policy, the terms and the store listings.
+- `docs.tickler.cloud`: the docs site (see `docs/reference/hosting-docs.md`). Until then, the Cloudflare Pages default address works and `DOCS_SITE_URL` covers it.
+- Email routing (Cloudflare Email Routing, free) for `security@`, `privacy@` and `support@tickler.cloud` to the owner's inbox. These addresses are already used in `SECURITY.md`, the privacy policy, the terms and the store listings.
 
 ## GitHub
 
@@ -66,8 +66,8 @@ Products:
 
 Domain, email, docs:
 
-- [ ] Buy gettickler.com. Set up email routing for security@, privacy@, support@.
-- [ ] Deploy the docs site on Cloudflare Pages (`docs/reference/hosting-docs.md`), attach `docs.gettickler.com`.
+- [x] Domain: tickler.cloud (owned). Docs at docs.tickler.cloud; email routing for support@, privacy@, security@, review.cloud (2026-12-06).
+- [ ] Deploy the docs site on Cloudflare Pages (`docs/reference/hosting-docs.md`), attach `docs.tickler.cloud`.
 - [ ] Fill the placeholders in `docs/privacy.md` and `docs/terms.md`: effective date, legal name, governing law.
 
 Review demo server:

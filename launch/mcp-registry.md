@@ -33,7 +33,7 @@ Save as `server.json` in the repo root at release time (the version must match t
     "url": "https://github.com/arpitj007/tickler-server",
     "source": "github"
   },
-  "websiteUrl": "https://docs.gettickler.com",
+  "websiteUrl": "https://docs.tickler.cloud",
   "version": "1.0.0",
   "packages": [
     {

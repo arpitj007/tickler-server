@@ -26,11 +26,11 @@ Open an issue: [github.com/arpitj007/tickler-server/issues](https://github.com/a
 
 ## Security issues
 
-Please don't post them publicly. Email **security@gettickler.com**. See [Security](/security#reporting-a-problem).
+Please don't post them publicly. Email **security@tickler.cloud**. See [Security](/security#reporting-a-problem).
 
 ## Email
 
-support@gettickler.com, for things that don't fit in public. Replies may take a few days; it's a small project.
+support@tickler.cloud, for things that don't fit in public. Replies may take a few days; it's a small project.
 
 ## Before you ask
 

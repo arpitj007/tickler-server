@@ -79,4 +79,4 @@ The only planned exception is an **optional** push relay (planned for v1.1, off 
 
 ## Reporting a problem
 
-Please report security issues privately to **security@gettickler.com**, not in public issues. See [SECURITY.md](https://github.com/arpitj007/tickler-server/blob/main/SECURITY.md) for what to include and what to expect.
+Please report security issues privately to **security@tickler.cloud**, not in public issues. See [SECURITY.md](https://github.com/arpitj007/tickler-server/blob/main/SECURITY.md) for what to include and what to expect.

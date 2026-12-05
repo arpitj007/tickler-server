@@ -1,8 +1,8 @@
 # Privacy policy
 
-**Effective:** [DATE OF FIRST RELEASE]. Applies to the Tickler apps for iPhone and Android, the Tickler server software, Tickler Cloud, and this website.
+**Effective:** 6 December 2026. Applies to the Tickler apps for iPhone and Android, the Tickler server software, Tickler Cloud, and this website.
 
-**Who we are:** Tickler is made by [OWNER LEGAL NAME] ("we"). Contact: privacy@gettickler.com.
+**Who we are:** Tickler is made by [OWNER LEGAL NAME] ("we"). Contact: privacy@tickler.cloud.
 
 ## The short version
 
@@ -75,7 +75,7 @@ This documentation website is a static site. We don't use analytics, cookies or 
 
 ## The review demo server
 
-To let Apple and Google review the apps, we run a demo Tickler server that contains only made-up sample data and is reset every night. It is not used by regular users, and no real user data is ever sent to it.
+App reviewers at Apple and Google use the app's built-in demo mode, which works with made-up sample data on the device, or a Tickler Cloud account of their own.
 
 ## App Store and Google Play privacy labels
 
@@ -94,7 +94,7 @@ Tickler is a general productivity tool, not directed at children. Tickler Cloud 
 ## Your rights
 
 - **Self-hosted:** we don't hold any personal data about you, so there is nothing for us to access, correct, export or delete. All of your Tickler data is on your own server and phone, under your control: export it from **Settings, then Export**, and delete it by removing your server and using **Disconnect and erase**.
-- **Tickler Cloud:** you can access and export your data in the app at any time and delete your account there. For anything else (for example, a question about what we hold), email privacy@gettickler.com. Depending on where you live (for example, under the GDPR or CCPA), you may have further rights, such as to object or to complain to a data protection authority.
+- **Tickler Cloud:** you can access and export your data in the app at any time and delete your account there. For anything else (for example, a question about what we hold), email privacy@tickler.cloud. Depending on where you live (for example, under the GDPR or CCPA), you may have further rights, such as to object or to complain to a data protection authority.
 
 ## Changes
 
@@ -102,4 +102,4 @@ If this policy changes, we'll update this page and the effective date, and menti
 
 ## Contact
 
-privacy@gettickler.com
+privacy@tickler.cloud

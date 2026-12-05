@@ -4,7 +4,7 @@ Thank you for helping keep Tickler and its users safe.
 
 ## Reporting a vulnerability
 
-Email **security@gettickler.com**. Please don't open a public issue or discussion for security problems.
+Email **security@tickler.cloud**. Please don't open a public issue or discussion for security problems.
 
 If you prefer, use GitHub's private vulnerability reporting: the **Security** tab of this repository, then **Report a vulnerability**.
 
@@ -60,4 +60,4 @@ Examples of what we care about: authentication or token bypass, reading another 
 
 ## How Tickler is designed
 
-See the security and threat model page in the docs: `docs/security.md`, published at https://docs.gettickler.com/security.
+See the security and threat model page in the docs: `docs/security.md`, published at https://docs.tickler.cloud/security.

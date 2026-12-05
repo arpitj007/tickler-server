@@ -54,15 +54,15 @@ Free: Timeline, Projects, Important, origin links, one server and local notifica
 Pro adds Money, budgets and alerts, home screen widgets, more than one server (Personal and Work), and export. Choose monthly, yearly with a free trial, or a one-time purchase. Purchases go through Google Play. Subscriptions renew automatically until cancelled; manage or cancel them any time in Google Play, Payments and subscriptions.
 
 Open source server (AGPL-3.0): github.com/arpitj007/tickler-server
-Privacy policy: https://docs.gettickler.com/privacy
-Terms: https://docs.gettickler.com/terms
+Privacy policy: https://docs.tickler.cloud/privacy
+Terms: https://docs.tickler.cloud/terms
 ```
 
 ## Category, tags, contact
 
 - App category: **Productivity**.
 - Tags (pick in the Play Console from Google's list): Calendar, Productivity, To-do list or the closest available.
-- Contact email: support@gettickler.com. Website: https://docs.gettickler.com. Privacy policy: https://docs.gettickler.com/privacy.
+- Contact email: support@tickler.cloud. Website: https://docs.tickler.cloud. Privacy policy: https://docs.tickler.cloud/privacy.
 - Ads: **No, this app contains no ads.**
 
 ## Data safety form

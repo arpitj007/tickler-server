@@ -17,7 +17,7 @@ npm run docs:preview  # serve the built site
 The public address is one value at the top of `docs/.vitepress/config.ts`:
 
 ```ts
-export const SITE_URL = (process.env.DOCS_SITE_URL ?? 'https://docs.gettickler.com')
+export const SITE_URL = (process.env.DOCS_SITE_URL ?? 'https://docs.tickler.cloud')
 ```
 
 It's used for the sitemap and canonical links. Change the default when the domain is decided, or set `DOCS_SITE_URL` in the hosting build settings (handy for a `pages.dev` address before the domain exists).
@@ -37,7 +37,7 @@ It's used for the sitemap and canonical links. Change the default when the domai
 | Environment variable (optional) | `DOCS_SITE_URL` = the address you'll use |
 
 3. Save and deploy. The site appears at `https://<project>.pages.dev`.
-4. Custom domain: in the Pages project, **Custom domains**, **Set up a domain**, enter `docs.gettickler.com`. Add it here first; a hand-made CNAME alone fails with error 522. A subdomain can point (CNAME) to `<project>.pages.dev` from any DNS provider; an apex domain must be a zone on Cloudflare.
+4. Custom domain: in the Pages project, **Custom domains**, **Set up a domain**, enter `docs.tickler.cloud`. Add it here first; a hand-made CNAME alone fails with error 522. A subdomain can point (CNAME) to `<project>.pages.dev` from any DNS provider; an apex domain must be a zone on Cloudflare.
 5. Optional: under **Settings**, **Builds**, set **Build watch paths** to `docs/**` so server-only commits don't rebuild the site.
 
 Note: Cloudflare now suggests Workers (with static assets) for new projects. Pages still works and is the simplest for a static VitePress site; moving later is easy because the output is plain static files.

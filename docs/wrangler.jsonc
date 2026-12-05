@@ -1,0 +1,15 @@
+// The docs site (privacy policy, terms, support, guides) as a static Worker on docs.tickler.cloud.
+// Deploy: npm run docs:build && npx wrangler deploy
+// The Custom Domain makes the DNS record; the zone route beats tickler-cloud's wildcard route.
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "tickler-docs",
+  "compatibility_date": "2026-08-22",
+  "assets": { "directory": ".vitepress/dist", "html_handling": "drop-trailing-slash", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "docs.tickler.cloud", "custom_domain": true },
+    // More specific than tickler-cloud's *.tickler.cloud/* route, so it wins.
+    { "pattern": "docs.tickler.cloud/*", "zone_name": "tickler.cloud" }
+  ],
+  "workers_dev": false
+}

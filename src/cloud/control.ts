@@ -152,7 +152,7 @@ export function createControl(deps: ControlDeps) {
     c.header("cache-control", "no-store");
   });
 
-  app.get("/", (c) => c.text("Tickler Cloud\n"));
+  app.get("/", (c) => c.redirect("https://docs.tickler.cloud", 302));
   app.get("/v1/health", (c) => c.json({ ok: true, name: "tickler-cloud", version: VERSION, api: API_VERSION }));
 
   // ---------- sign in

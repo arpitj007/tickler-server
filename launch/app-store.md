@@ -71,8 +71,8 @@ Free: Timeline, Projects, Important, origin links, one server and local notifica
 Pro adds Money, budgets and alerts, widgets, more than one server (Personal and Work), and export. Choose monthly, yearly with a free trial, or a one-time purchase. Payment is charged to your Apple Account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period; manage them in your Apple Account settings.
 
 Open source server (AGPL-3.0): github.com/arpitj007/tickler-server
-Privacy policy: https://docs.gettickler.com/privacy
-Terms: https://docs.gettickler.com/terms
+Privacy policy: https://docs.tickler.cloud/privacy
+Terms: https://docs.tickler.cloud/terms
 ```
 
 ## Description, version B: with compatibility line (3189 / 4000)
@@ -111,8 +111,8 @@ Free: Timeline, Projects, Important, origin links, one server and local notifica
 Pro adds Money, budgets and alerts, widgets, more than one server (Personal and Work), and export. Choose monthly, yearly with a free trial, or a one-time purchase. Payment is charged to your Apple Account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period; manage them in your Apple Account settings.
 
 Open source server (AGPL-3.0): github.com/arpitj007/tickler-server
-Privacy policy: https://docs.gettickler.com/privacy
-Terms: https://docs.gettickler.com/terms
+Privacy policy: https://docs.tickler.cloud/privacy
+Terms: https://docs.tickler.cloud/terms
 
 Claude and Claude Code are trademarks of Anthropic, PBC. ChatGPT and Codex are trademarks of OpenAI. Cursor and Gemini are trademarks of their owners. Tickler is an independent app and is not affiliated with or endorsed by them.
 ```
@@ -147,14 +147,14 @@ Welcome to Tickler 1.0.
 • Demo mode to try everything first
 • Tickler Pro: Money, budgets, forecasts, widgets and multiple servers
 
-Questions or ideas? Join us on GitHub Discussions.
+Questions or ideas? Write to support@tickler.cloud.
 ```
 
 ## URLs
 
-- Support URL: https://docs.gettickler.com/support
-- Marketing URL: https://docs.gettickler.com
-- Privacy policy URL: https://docs.gettickler.com/privacy
+- Support URL: https://docs.tickler.cloud/support
+- Marketing URL: https://docs.tickler.cloud
+- Privacy policy URL: https://docs.tickler.cloud/privacy
 - If the domain isn't live yet, use the Cloudflare Pages address of the docs site.
 
 ## Age rating answers
@@ -178,14 +178,21 @@ Expected result: **4+**.
 
 ## App privacy ("nutrition label")
 
-Answer: **Data Not Collected.**
+Tickler Cloud stores data on our servers, so the answer is no longer "Data Not Collected"
+(changed 2026-12-06; matches ios/Tickler/Resources/PrivacyInfo.xcprivacy and docs/privacy.md).
 
-Reasoning, per https://developer.apple.com/app-store/app-privacy-details/ (checked 2026-11-06): "collect" means transmitting data off the device in a way that lets the developer or its partners access it beyond real-time servicing. Tickler sends data only to a server the user deploys and controls; the developer has no access to it, and there are no analytics, ads or third-party SDKs. Apple's page doesn't explicitly discuss user-hosted servers, so keep the reasoning in the review notes.
+Data types, each **linked to the user**, **not used for tracking**, purpose **App Functionality** only:
 
-- Tracking: **No.**
-- Third-party SDKs: none. Purchases use StoreKit 2 on the device.
-- Crash data: only Apple's own opt-in diagnostics, which don't count as developer collection.
-- Re-check before shipping the v1.1 push relay: it would store an APNs device token on our relay, which likely means declaring **Identifiers: Device ID, not linked to the user, not used for tracking, App Functionality**.
+| Category | Type |
+| --- | --- |
+| Contact Info | Email Address (from Sign in with Apple) |
+| User Content | Other User Content (entries, projects, checklists) |
+| Financial Info | Other Financial Info (revenue and cost figures from connected money sources) |
+| Identifiers | User ID (Cloud account id) |
+| Purchases | Purchase History (App Store subscription transactions) |
+
+- Tracking: **No.** No third-party SDKs; purchases use StoreKit 2.
+- Self-hosted users send nothing to us, but the label covers the whole app, so Cloud's data is declared.
 
 ## App Review notes
 
