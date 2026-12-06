@@ -117,7 +117,7 @@ export async function createBridgeCode(ctx: Ctx, actor: Actor) {
   return { code, expires_at: expires };
 }
 
-export const bridgeCommand = (base: string, code: string) => `npx tickler bridge install --server ${base} --code ${code}`;
+export const bridgeCommand = (base: string, code: string) => `npx tickler-cli bridge install --server ${base} --code ${code}`;
 
 /** A bridge pairs with a code the phone made (POST /api/bridge-codes) or a /setup pairing code. Single use. */
 export async function pairBridge(ctx: Ctx, rawCode: string, machine: string, name: string | null) {

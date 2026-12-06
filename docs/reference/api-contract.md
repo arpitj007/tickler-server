@@ -295,7 +295,7 @@ iPhone ──POST /api/dispatches──▶ Tickler server ◀──long poll─�
 
 ### The bridge
 
-`npx tickler bridge install --server <url> --code <code>` (npm package `tickler`, source in
+`npx tickler-cli bridge install --server <url> --code <code>` (npm package `tickler-cli`, source in
 `packages/tickler/`) pairs the computer, copies itself to `~/.tickler/bridge/tickler.mjs` and keeps
 running with launchd (`~/Library/LaunchAgents/com.gettickler.bridge.plist`) or a systemd user unit
 (`~/.config/systemd/user/tickler-bridge.service`). Without `--server` and `--code` it asks for them.
@@ -317,7 +317,7 @@ Config `~/.tickler/bridge.json` (mode 600):
 
 #### `POST /api/bridge-codes` (device)
 
-→ `201 { "code": "K7Q2M9PX", "expires_at": "…", "command": "npx tickler bridge install --server https://… --code K7Q2M9PX" }`.
+→ `201 { "code": "K7Q2M9PX", "expires_at": "…", "command": "npx tickler-cli bridge install --server https://… --code K7Q2M9PX" }`.
 Single use, valid 15 minutes. The app shows `command`. A `/setup` pairing code also works.
 
 #### `POST /api/bridge/pair` (no auth; 10 per 10 minutes per IP)

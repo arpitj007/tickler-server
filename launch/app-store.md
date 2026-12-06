@@ -228,7 +228,7 @@ No data is collected by the developer. Data goes only between the phone and the 
 PERMISSIONS
 Camera: only to scan the pairing QR code. Notifications: requested in setup step 5, after an explanation, for local reminders.
 
-Contact: [OWNER NAME], [OWNER EMAIL], [PHONE]
+Contact: Arpit Kumar, review@tickler.cloud, +91 81188 36692 (set in App Store Connect)
 ```
 
 Notes for the owner:

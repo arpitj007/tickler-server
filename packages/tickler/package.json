@@ -1,5 +1,5 @@
 {
-  "name": "tickler",
+  "name": "tickler-cli",
   "version": "0.1.0",
   "description": "Tickler command line: `tickler bridge` runs prompts from the Tickler app in your AI agents' sessions on this computer.",
   "license": "AGPL-3.0-only",

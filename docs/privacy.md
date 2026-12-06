@@ -2,7 +2,7 @@
 
 **Effective:** 6 December 2026. Applies to the Tickler apps for iPhone and Android, the Tickler server software, Tickler Cloud, and this website.
 
-**Who we are:** Tickler is made by [OWNER LEGAL NAME] ("we"). Contact: privacy@tickler.cloud.
+**Who we are:** Tickler is made by Arpit Kumar ("we"). Contact: privacy@tickler.cloud.
 
 ## The short version
 

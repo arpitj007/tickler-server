@@ -3,7 +3,7 @@
 // Tickler server, long-polls for prompts you send from the phone ("Run in agent"), and hands each one
 // to the agent's own CLI with the message on stdin. The runner table below is built in: the server
 // sends messages, never commands. Contract: docs/reference/api-contract.md, "Run in agent".
-// No dependencies, so `npx tickler` starts fast and the installed copy can't break on an update.
+// No dependencies, so `npx tickler-cli` starts fast and the installed copy can't break on an update.
 import { spawn, execFileSync } from "node:child_process";
 import { accessSync, chmodSync, constants, copyFileSync, existsSync, mkdirSync, readFileSync, realpathSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { homedir, hostname, platform, userInfo } from "node:os";
@@ -347,7 +347,7 @@ const log = (msg) => console.log(`${new Date().toISOString()} ${msg}`);
 async function bridge() {
   let cfg = loadConfig();
   if (!cfg.server || !cfg.token) {
-    console.error("This computer isn't paired yet. Run: npx tickler bridge install");
+    console.error("This computer isn't paired yet. Run: npx tickler-cli bridge install");
     process.exit(1);
   }
   let runners = availableRunners(cfg);
@@ -370,7 +370,7 @@ async function bridge() {
   let backoff = 1000;
   for (;;) {
     if (removed) {
-      log("This bridge was removed in the app. Run `npx tickler bridge install` to pair again.");
+      log("This bridge was removed in the app. Run `npx tickler-cli bridge install` to pair again.");
       await sleep(5 * 60_000);
       await beat();
       continue;
@@ -542,12 +542,12 @@ async function install(args) {
   const r = await api(cfg, "POST", "/api/bridge/heartbeat", heartbeatBody(cfg, runners));
   if (r.status !== 200) throw new Error(r.body?.error?.message ?? `The server answered HTTP ${r.status}`);
   if (args.includes("--no-service")) {
-    console.log("Run `npx tickler bridge` to start it.");
+    console.log("Run `npx tickler-cli bridge` to start it.");
     return;
   }
   const where = installService();
   if (where) console.log(`Running in the background with ${where}. Log: ${LOG}`);
-  else console.log("Start it with `npx tickler bridge` and keep it running (no launchd or systemd here).");
+  else console.log("Start it with `npx tickler-cli bridge` and keep it running (no launchd or systemd here).");
   console.log("Your phone now shows this computer under Run with AI.");
 }
 

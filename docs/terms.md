@@ -62,4 +62,4 @@ We may update these terms; the effective date above will change and we'll mentio
 
 support@tickler.cloud, or [GitHub Discussions](https://github.com/arpitj007/tickler-server/discussions).
 
-Governing law: [OWNER TO DECIDE, e.g. the country of the developer's residence].
+Governing law: the laws of India.

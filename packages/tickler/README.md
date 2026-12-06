@@ -9,7 +9,7 @@ Runs prompts you send from the Tickler app ("Build with AI", "Send to chat") in 
 sessions on this computer: T3 Code, Claude Code and Codex, plus Gemini CLI if you opt in.
 
 ```sh
-npx tickler bridge install --server https://your-tickler-server --code K7Q2M9PX
+npx tickler-cli bridge install --server https://your-tickler-server --code K7Q2M9PX
 ```
 
 Get the command with its one-time code in the app, under **Run with AI**. It pairs this computer and

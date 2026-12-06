@@ -38,7 +38,7 @@ describe("bridge pairing", () => {
     const { t, device, bridge, command, pairStatus } = await setup();
     expect(pairStatus).toBe(201);
     expect(bridge).toMatch(/^tkb_/);
-    expect(command).toMatch(/^npx tickler bridge install --server http:\/\/tickler\.test --code [A-Z0-9]{8}$/);
+    expect(command).toMatch(/^npx tickler-cli bridge install --server http:\/\/tickler\.test --code [A-Z0-9]{8}$/);
     // Single use.
     const code = command.split(" ").pop()!;
     const again = await t.req("/api/bridge/pair", { method: "POST", json: { code, machine: "x" } });
