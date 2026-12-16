@@ -196,46 +196,35 @@ Data types, each **linked to the user**, **not used for tracking**, purpose **Ap
 
 ## App Review notes
 
-Paste into App Review Information, Notes. Replace the bracketed values.
+This is the text in App Store Connect (App Review Information > Notes), read back from the API on 2026-12-17. Edit it there and copy it here, so the two never drift apart.
 
 ```
-Tickler is a client app for a server that each user hosts themselves (open source: https://github.com/arpitj007/tickler-server). There is no account with us and no backend of ours.
+Tickler is a calendar that AI tools (coding agents, chat assistants) write to through MCP, an open protocol. Users either let us host a private server for them (Tickler Cloud) or run the open-source server themselves (https://github.com/arpitj007/tickler-server).
 
-TWO WAYS TO REVIEW
-
-1) Demo server with sample data (closest to real use)
-- Open the app, tap "Set up my server", then "I already have a server", then "Enter code instead".
-- Server URL: [DEMO_SERVER_URL]
-- Pairing code: [REVIEW_PAIRING_CODE]
-This server is hosted by us, contains only fake sample data, and is reset every night. The review pairing code can be used repeatedly.
-
-2) Built-in demo mode (no network needed)
-- On the first screen tap "See it with demo data". Every screen works with local sample data, including the Pro screens (marked "Pro").
-- To leave demo mode: Settings > Demo mode.
-
-WHAT THE APP DOES
-AI tools (coding agents and chat assistants) add entries to the user's own server through MCP, an open protocol. The app shows them on a Day/Week/Month timeline, with a link back to the conversation that created each entry. Pro adds a Money tab showing the user's own app sales and service costs, fetched by the user's server with read-only keys.
+HOW TO REVIEW (no login credentials needed)
+1) Built-in demo mode, no network needed: on the first screen tap "See it with demo data". Every screen works with local sample data, including the Pro screens (Money, budgets, widgets).
+2) Tickler Cloud, the full real flow: first screen > "Set up my server" > "Tickler Cloud" > Sign in with Apple > choose a plan (sandbox purchase) > "Open my Tickler". This creates a real private server for the reviewer's account on tickler.cloud and pairs the phone with it.
 
 IN-APP PURCHASES
-Tickler Pro (monthly, yearly with free trial, lifetime) is offered on the Money tab, Widgets settings and Add server screen. It is never shown during onboarding. Restore Purchases is in Settings > Subscription.
+- Tickler Pro (monthly, yearly with 7-day trial, lifetime): shown from Pro screens (Money tab, Settings > Tickler Pro, adding a second server). Never in onboarding.
+- Tickler Cloud (monthly, yearly with 7-day trial): step 2 of the Tickler Cloud setup. Includes Pro.
+- Restore purchases: on both plan screens and in Settings > Tickler Pro.
 
 ACCOUNT DELETION (5.1.1(v))
-The app has no account system: there is no sign-up or login with us. Pairing connects the phone to the user's own server with a device token. Settings > "Disconnect and erase" removes the server address, the token and all local data from the device, and revokes the device on the server.
-
-PRIVACY
-No data is collected by the developer. Data goes only between the phone and the server the user runs. No analytics, ads or third-party SDKs.
+Tickler Cloud accounts: Settings > (the Cloud server) > Delete Tickler Cloud account. This deletes the account and the hosted server and revokes Sign in with Apple. Self-hosted users have no account with us; Settings > Disconnect and erase removes everything from the device.
 
 PERMISSIONS
-Camera: only to scan the pairing QR code. Notifications: requested in setup step 5, after an explanation, for local reminders.
+Camera: only to scan the pairing QR code of a self-hosted server. Notifications: local reminders, asked after an explanation.
 
-Contact: Arpit Kumar, review@tickler.cloud, +91 81188 36692 (set in App Store Connect)
+Privacy policy: https://docs.tickler.cloud/privacy
 ```
+
+Contact (set in App Store Connect): Arpit Kumar, review@tickler.cloud, +91 81188 36692. No demo account: demo mode and Sign in with Apple cover review.
 
 Notes for the owner:
 
-- Guideline 2.1(a) asks for a working demo account when an app needs a login, and says a built-in demo mode replaces it only with Apple's prior approval. That's why we give **both** the demo server (acts as the demo account) and demo mode.
-- The demo server needs a **reusable review pairing code** that doesn't expire after 10 minutes. Server to-do: support a fixed code, for example through a setting only enabled on the review server, and keep it working through review and every update.
-- Keep the demo server up during every review. App Review can take a few days.
+- During App Review the app holds a sandbox receipt, so `Cloud.baseURL` (ios/Tickler/Core/Cloud.swift) sends the reviewer to the **staging** control plane, which accepts sandbox purchases. Production refuses them (`CLOUD_ACCEPT_SANDBOX` is false). Keep staging up, with its Sign in with Apple secrets, through every review.
+- Vela's rejections (iptv/iptv/RELEASE.md section 9) came from notes that contradicted the build and from unanswered questions. When the app changes, update these notes in the same change: plans, where each purchase is, and the exact button labels.
 
 ## Screenshots: 6 frames, 1320 x 2868 (6.9" iPhone, portrait)
 
